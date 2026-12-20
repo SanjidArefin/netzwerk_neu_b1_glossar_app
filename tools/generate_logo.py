@@ -1,6 +1,6 @@
 """Generate the glossary logo and platform launcher images (requires Pillow)."""
 from pathlib import Path
-from PIL import Image, ImageDraw, ImageChops
+from PIL import Image, ImageDraw
 
 ROOT = Path(__file__).resolve().parents[1]
 GREEN = (88, 204, 2)
@@ -36,7 +36,7 @@ def launcher(size, adaptive=False):
         d = ImageDraw.Draw(canvas)
         d.rounded_rectangle((0,0,n-1,n-1), radius=round(n*.20), fill="white")
     # Adaptive icon artwork fits within Android's central safe area.
-    h = round(n * (.54 if adaptive else .76))
+    h = round(n * (.54 if adaptive else .76) * .7)
     w = round(h*176/232)
     im = mark.resize((w,h), Image.Resampling.LANCZOS)
     canvas.alpha_composite(im, ((n-w)//2,(n-h)//2))

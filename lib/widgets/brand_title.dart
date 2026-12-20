@@ -25,7 +25,7 @@ class BrandTitle extends StatelessWidget {
     return const Row(
       mainAxisSize: MainAxisSize.min,
       children: [
-        GlossaryLogo(size: 32),
+        GlossaryLogo(size: 22.4),
         SizedBox(width: 9),
         Column(
           mainAxisSize: MainAxisSize.min,
@@ -51,6 +51,6 @@ class LoadingBrand extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    return const GlossaryLogo(size: 58);
+    return const GlossaryLogo(size: 40.6);
   }
 }
