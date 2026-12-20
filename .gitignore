@@ -50,6 +50,7 @@ app.*.map.json
 # Android signing (must NEVER be committed)
 android/key.properties
 android/local.properties
+/.signing/
 
 # AI agent context file
 CONTEXT.md
